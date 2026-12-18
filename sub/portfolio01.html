@@ -47,6 +47,8 @@
         .portfolio-card { background-color: #161824; border: 2px solid #2e3248; border-radius: 6px; height: 320px; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; position: relative; box-shadow: 4px 4px 0px #000; transition: border-color 0.2s, transform 0.2s; box-sizing: border-box; }
         .portfolio-card:hover { border-color: #00ffcc; transform: translateY(-4px); }
         .card-img { width: 100%; height: 140px; background-color: #090a0f; border-bottom: 2px dashed #2e3248; display: flex; align-items: center; justify-content: center; color: #5a6080; font-family: 'Press Start 2P', cursive; font-size: 0.7rem; text-align: center; padding: 10px; flex-shrink: 0; }
+        .card-img:has(img) { padding: 0; }
+        .card-img img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
         .card-content { padding: 15px; height: 180px; display: flex; flex-direction: column; justify-content: space-between; box-sizing: border-box; flex-shrink: 0; }
         .card-category { font-size: 0.75rem; color: #c084fc; font-weight: bold; display: block; line-height: 1.2; }
         .card-title { font-size: 0.95rem; color: #ffffff; font-weight: 700; line-height: 1.3; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; height: 2.6em; word-break: keep-all; }
@@ -63,7 +65,7 @@
 
     <!-- 헤더 영역 -->
     <header class="header">
-        <div class="logo">
+        <div class="logo" onclick="location.href='../main.html'">
             <div class="logo-icon">🛡️</div>
             <span class="logo-text">MY QUEST LOG</span>
         </div>
@@ -78,20 +80,20 @@
             <ul class="main-menu">
                 <li><a href="../main.html">메인페이지</a></li>
                 <li class="has-sub">
-                    <a href="#about">자기소개 <span class="arrow">▼</span></a>
+                    <a href="../main.html#about">자기소개 <span class="arrow">▼</span></a>
                     <ul class="sub-menu">
-                        <li><a href="#about">프로필 & 능력치</a></li>
-                        <li><a href="#about">성장 히스토리</a></li>
+                        <li><a href="../main.html#about">프로필 & 능력치</a></li>
+                        <li><a href="../main.html#career">성장 히스토리</a></li>
                     </ul>
                 </li>
                 <li class="has-sub">
                     <a href="#">경력 홈페이지 <span class="arrow">▼</span></a>
                     <ul class="sub-menu">
-                        <li><a href="#">전 회사 제작 홈페이지</a></li>
+                        <li><a href="portfolio01.html">전 회사 제작 홈페이지</a></li>
                         <li><a href="#">프로젝트 갤러리</a></li>
                     </ul>
                 </li>
-                <li><a href="#">문의사항</a></li>
+                <li><a href="../main.html#contact">문의사항</a></li>
             </ul>
         </nav>
     </header>
@@ -118,328 +120,327 @@
         <main class="portfolio-grid" id="portfolioGrid">
 
             <article class="portfolio-card" data-category="호텔/숙박">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page01.jpg" alt="농암대펜션 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">호텔/숙박</span>
                     <h2 class="card-title">농암대펜션</h2>
                     <p class="card-url">nongampension.com</p>
-                    <a href="http://nongampension.com/" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page01.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
             
             <!-- 호텔/숙박 -->
             <article class="portfolio-card" data-category="호텔/숙박">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page02.jpg" alt="해운대 오뜨호텔 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">호텔/숙박</span>
                     <h2 class="card-title">해운대 오뜨호텔</h2>
                     <p class="card-url">hautehotel.kr</p>
-                    <!-- <a href="http://hautehotel.kr" target="_blank" class="card-link">ENTER SITE</a> -->
-                     <a href="../page/page01.html" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page02.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="호텔/숙박">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page03.jpg" alt="창원 아바호텔 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">호텔/숙박</span>
                     <h2 class="card-title">창원 아바호텔</h2>
                     <p class="card-url">avahotel.kr</p>
-                    <a href="http://avahotel.kr" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page03.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="호텔/숙박">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page04.jpg" alt="해운대 더베이호텔 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">호텔/숙박</span>
                     <h2 class="card-title">해운대 더베이호텔</h2>
                     <p class="card-url">thebayhotel.kr</p>
-                    <a href="http://thebayhotel.kr" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page04.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="호텔/숙박">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page05.jpg" alt="다대 브라운도트호텔(구 오이아) 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">호텔/숙박</span>
                     <h2 class="card-title">다대 브라운도트호텔(구 오이아)</h2>
                     <p class="card-url">browndothotel.kr</p>
-                    <a href="http://browndothotel.kr" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page05.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="호텔/숙박">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page06.jpg" alt="명지 JK 제이케이호텔 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">호텔/숙박</span>
                     <h2 class="card-title">명지 JK 제이케이호텔</h2>
                     <p class="card-url">jkhotel.co.kr</p>
-                    <a href="http://jkhotel.co.kr" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page06.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="호텔/숙박">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page07.jpg" alt="부평동 보브호텔 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">호텔/숙박</span>
                     <h2 class="card-title">부평동 보브호텔</h2>
                     <p class="card-url">vovhotel.kr</p>
-                    <a href="http://vovhotel.kr" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page07.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="호텔/숙박">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page08.jpg" alt="창원 브이호텔 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">호텔/숙박</span>
                     <h2 class="card-title">창원 브이호텔</h2>
                     <p class="card-url">vhotel.kr</p>
-                    <a href="http://vhotel.kr" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page08.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="호텔/숙박">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page09.jpg" alt="대연동 온나호텔 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">호텔/숙박</span>
                     <h2 class="card-title">대연동 온나호텔</h2>
                     <p class="card-url">onnahotel.kr</p>
-                    <a href="http://onnahotel.kr" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page09.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="호텔/숙박">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page10.jpg" alt="대연 하운드호텔 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">호텔/숙박</span>
                     <h2 class="card-title">대연 하운드호텔</h2>
                     <p class="card-url">houndhotel.net</p>
-                    <a href="http://houndhotel.net" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page10.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="호텔/숙박">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page11.jpg" alt="해운대 해리움 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">호텔/숙박</span>
                     <h2 class="card-title">해운대 해리움</h2>
                     <p class="card-url">haerium.kr</p>
-                    <a href="http://haerium.kr" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page11.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="호텔/숙박">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page12.jpg" alt="해운대 모모주스 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">호텔/숙박</span>
                     <h2 class="card-title">해운대 모모주스</h2>
                     <p class="card-url">momojuicehotel.kr</p>
-                    <a href="http://momojuicehotel.kr" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page12.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="호텔/숙박">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page13.jpg" alt="해운대 아크블루 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">호텔/숙박</span>
                     <h2 class="card-title">해운대 아크블루</h2>
                     <p class="card-url">arkbluehotel.kr</p>
-                    <a href="http://arkbluehotel.kr" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page13.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="호텔/숙박">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page14.jpg" alt="에어포트호텔 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">호텔/숙박</span>
                     <h2 class="card-title">에어포트호텔</h2>
                     <p class="card-url">airporthotel.kr</p>
-                    <a href="http://airporthotel.kr" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page14.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="호텔/숙박">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page15.jpg" alt="하단 H모먼트호텔 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">호텔/숙박</span>
                     <h2 class="card-title">하단 H모먼트호텔</h2>
                     <p class="card-url">hmomenthotel.kr</p>
-                    <a href="http://hmomenthotel.kr" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page15.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="호텔/숙박">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page16.jpg" alt="남포 리자인호텔 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">호텔/숙박</span>
                     <h2 class="card-title">남포 리자인호텔</h2>
                     <p class="card-url">lesignhotel.co.kr</p>
-                    <a href="http://lesignhotel.co.kr" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page16.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="호텔/숙박">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page17.jpg" alt="송정 리자인호텔 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">호텔/숙박</span>
                     <h2 class="card-title">송정 리자인호텔</h2>
                     <p class="card-url">lesignhotel.kr</p>
-                    <a href="http://lesignhotel.kr" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page17.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="호텔/숙박">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page18.jpg" alt="송정 고준관호텔 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">호텔/숙박</span>
                     <h2 class="card-title">송정 고준관호텔</h2>
                     <p class="card-url">gojunkwanhotel.kr</p>
-                    <a href="http://gojunkwanhotel.kr" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page18.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="호텔/숙박">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page19.jpg" alt="반디펜션가든 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">호텔/숙박</span>
                     <h2 class="card-title">반디펜션가든</h2>
                     <p class="card-url">bandipension.com</p>
-                    <a href="http://bandipension.com" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page19.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="호텔/숙박">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page20.jpg" alt="하나민박(이즈하라파크) 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">호텔/숙박</span>
                     <h2 class="card-title">하나민박(이즈하라파크)</h2>
                     <p class="card-url">izuharapark.com</p>
-                    <a href="https://izuharapark.com" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page20.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="호텔/숙박">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page21.jpg" alt="국제부동산(호텔스에셋) 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">호텔/숙박</span>
                     <h2 class="card-title">국제부동산(호텔스에셋)</h2>
                     <p class="card-url">hotelsasset.com</p>
-                    <a href="https://hotelsasset.com" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page21.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <!-- 병원/의원 -->
             <article class="portfolio-card" data-category="병원/의원">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page22.jpg" alt="리즈인여성의원 (난임) 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">병원/의원</span>
                     <h2 class="card-title">리즈인여성의원 (난임)</h2>
                     <p class="card-url">lizin.co.kr / 리즈인.com</p>
-                    <a href="https://lizin.co.kr" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page22.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="병원/의원">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page23.jpg" alt="리즈인여성의원 (암센터) 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">병원/의원</span>
                     <h2 class="card-title">리즈인여성의원 (암센터)</h2>
                     <p class="card-url">lizin2.ktpusan.com</p>
-                    <a href="https://lizin2.ktpusan.com" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page23.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <!-- 식음료/프랜차이즈 -->
             <article class="portfolio-card" data-category="식음료/프랜차이즈">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page24.jpg" alt="참존동네식당 (프랜차이즈) 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">식음료/프랜차이즈</span>
                     <h2 class="card-title">참존동네식당 (프랜차이즈)</h2>
                     <p class="card-url">charmzonefood.kr</p>
-                    <a href="https://charmzonefood.kr" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page24.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="식음료/프랜차이즈">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page25.jpg" alt="(주)본가쌀로만 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">식음료/프랜차이즈</span>
                     <h2 class="card-title">(주)본가쌀로만</h2>
                     <p class="card-url">bonga.kr</p>
-                    <a href="https://bonga.kr" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page25.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="식음료/프랜차이즈">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page26.jpg" alt="꼬꼬아찌 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">식음료/프랜차이즈</span>
                     <h2 class="card-title">꼬꼬아찌</h2>
                     <p class="card-url">kokoazzi.com</p>
-                    <a href="https://kokoazzi.com" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page26.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <!-- 쇼핑몰/커머스 -->
             <article class="portfolio-card" data-category="쇼핑몰/커머스">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page27.jpg" alt="로미 쇼핑몰 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">쇼핑몰/커머스</span>
                     <h2 class="card-title">로미 쇼핑몰</h2>
                     <p class="card-url">romy.kr</p>
-                    <a href="https://romy.kr" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page27.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="쇼핑몰/커머스">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page28.jpg" alt="브람스피아노학원(쇼핑몰) 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">쇼핑몰/커머스</span>
                     <h2 class="card-title">브람스피아노학원(쇼핑몰)</h2>
                     <p class="card-url">seohassaem.com</p>
-                    <a href="https://seohassaem.com" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page28.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="쇼핑몰/커머스">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page29.jpg" alt="메가맥스약국 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">쇼핑몰/커머스</span>
                     <h2 class="card-title">메가맥스약국</h2>
                     <p class="card-url">megamax.kr</p>
-                    <a href="https://megamax.kr" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page29.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <!-- 관광/협회/공공 -->
             <article class="portfolio-card" data-category="관광/협회/공공">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page30.jpg" alt="한국체육개발원 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">관광/협회/공공</span>
                     <h2 class="card-title">한국체육개발원</h2>
                     <p class="card-url">ksdi.or.kr</p>
-                    <a href="https://ksdi.or.kr" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page30.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="관광/협회/공공">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page31.jpg" alt="부산트롯가요제 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">관광/협회/공공</span>
                     <h2 class="card-title">부산트롯가요제</h2>
                     <p class="card-url">부산트롯가요제.com</p>
-                    <a href="https://부산트롯가요제.com" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page31.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="관광/협회/공공">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page32.jpg" alt="자수정동굴나라 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">관광/협회/공공</span>
                     <h2 class="card-title">자수정동굴나라</h2>
                     <p class="card-url">jsjland.co.kr</p>
-                    <a href="https://jsjland.co.kr" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page32.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
@@ -449,98 +450,98 @@
                     <span class="card-category">관광/협회/공공</span>
                     <h2 class="card-title">멍스런</h2>
                     <p class="card-url">petrace.or.kr</p>
-                    <a href="https://petrace.or.kr" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page33.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="관광/협회/공공">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page34.jpg" alt="서울 오픈 마라톤 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">관광/협회/공공</span>
                     <h2 class="card-title">서울 오픈 마라톤</h2>
                     <p class="card-url">seoulopen.or.kr</p>
-                    <a href="https://seoulopen.or.kr" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page34.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="관광/협회/공공">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page35.jpg" alt="한국스포츠관광마케팅협회(리뉴얼) 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">관광/협회/공공</span>
                     <h2 class="card-title">한국스포츠관광마케팅협회(리뉴얼)</h2>
                     <p class="card-url">kstma.com</p>
-                    <a href="http://www.kstma.com/" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page35.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="관광/협회/공공">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page36.jpg" alt="배내골 주민자치회 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">관광/협회/공공</span>
                     <h2 class="card-title">배내골 주민자치회</h2>
                     <p class="card-url">배내골.kr</p>
-                    <a href="https://배내골.kr" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page36.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="관광/협회/공공">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page37.jpg" alt="배내골 애플런 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">관광/협회/공공</span>
                     <h2 class="card-title">배내골 애플런</h2>
                     <p class="card-url">k-marathon.or.kr</p>
-                    <a href="https://k-marathon.or.kr" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page37.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <!-- 기타/기업/빌딩 -->
             <article class="portfolio-card" data-category="기타/기업/빌딩">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page38.jpg" alt="용성건설 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">기타/기업/빌딩</span>
                     <h2 class="card-title">용성건설</h2>
                     <p class="card-url">방수공사.net</p>
-                    <a href="https://방수공사.net" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page38.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="기타/기업/빌딩">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page39.jpg" alt="hlb에너지 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">기타/기업/빌딩 (기여 30%)</span>
                     <h2 class="card-title">hlb에너지</h2>
                     <p class="card-url">hlbenergy.com</p>
-                    <a href="https://hlbenergy.com" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page39.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="기타/기업/빌딩">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page40.jpg" alt="광양 EMS 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">기타/기업/빌딩 (기여 20%)</span>
                     <h2 class="card-title">광양 EMS</h2>
                     <p class="card-url">emskorea.org</p>
-                    <a href="https://emskorea.org" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page40.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="기타/기업/빌딩">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page41.jpg" alt="태경트레이딩 (리뉴얼) 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">기타/기업/빌딩</span>
                     <h2 class="card-title">태경트레이딩 (리뉴얼)</h2>
                     <p class="card-url">taekyong.net</p>
-                    <a href="https://taekyong.net" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page41.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
             <article class="portfolio-card" data-category="기타/기업/빌딩">
-                <div class="card-img">[ CAPTURE AREA ]</div>
+                <div class="card-img"><img src="../page/images/thumb/page42.jpg" alt="깨비화폐 메인 캡처" loading="lazy"></div>
                 <div class="card-content">
                     <span class="card-category">기타/기업/빌딩</span>
                     <h2 class="card-title">깨비화폐</h2>
                     <p class="card-url">icabucks.com</p>
-                    <a href="https://icabucks.com" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page42.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 
@@ -550,7 +551,7 @@
                     <span class="card-category">기타/기업/빌딩</span>
                     <h2 class="card-title">PNS 시스템</h2>
                     <p class="card-url">pns2.ktpusan.com</p>
-                    <a href="https://pns2.ktpusan.com" target="_blank" class="card-link">ENTER SITE</a>
+                    <a href="../page/page43.html" class="card-link">ENTER SITE</a>
                 </div>
             </article>
 

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>QUEST DETAIL - 해운대 오뜨호텔</title>
+    <title>QUEST DETAIL - 농암대펜션</title>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Noto+Sans+KR:wght@400;700;900&display=swap');
 
@@ -94,13 +94,18 @@
 
         /* 하단 이동 버튼 */
         .nav-bottom { display: flex; justify-content: space-between; align-items: center; }
+
+        /* 모바일 캡처용 휴대폰 프레임 */
+        .phone-frame { position: relative; height: 350px; aspect-ratio: 390 / 844; background: #1e0f32; border: 6px solid #1e0f32; border-radius: 26px; overflow: hidden; box-shadow: 0 8px 20px rgba(30, 15, 50, 0.35), 0 0 0 2px #a855f7; }
+        .phone-frame::before { content: ''; position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 38%; height: 9px; background: #1e0f32; border-radius: 0 0 8px 8px; z-index: 2; }
+        .phone-frame img { width: 100%; height: 100%; object-fit: cover; object-position: top; border-radius: 18px; display: block; }
     </style>
 </head>
 <body>
 
     <!-- 공통 헤더 -->
     <header class="header">
-        <div class="logo">
+        <div class="logo" onclick="location.href='../main.html'">
             <div class="logo-icon">🛡️</div>
             <span class="logo-text">MY QUEST LOG</span>
         </div>
@@ -113,12 +118,12 @@
 
         <nav class="nav-menu" id="navMenu">
             <ul class="main-menu">
-                <li><a href="index.html">메인페이지</a></li>
+                <li><a href="../main.html">메인페이지</a></li>
                 <li class="has-sub">
-                    <a href="#about">자기소개 <span class="arrow">▼</span></a>
+                    <a href="../main.html#about">자기소개 <span class="arrow">▼</span></a>
                     <ul class="sub-menu">
-                        <li><a href="#about">프로필 & 능력치</a></li>
-                        <li><a href="#about">성장 히스토리</a></li>
+                        <li><a href="../main.html#about">프로필 & 능력치</a></li>
+                        <li><a href="../main.html#career">성장 히스토리</a></li>
                     </ul>
                 </li>
                 <li class="has-sub">
@@ -128,7 +133,7 @@
                         <li><a href="#">프로젝트 갤러리</a></li>
                     </ul>
                 </li>
-                <li><a href="#">문의사항</a></li>
+                <li><a href="../main.html#contact">문의사항</a></li>
             </ul>
         </nav>
     </header>
@@ -145,10 +150,10 @@
                 <div class="detail-header">
                     <div>
                         <span class="quest-tag">호텔/숙박</span>
-                        <h1 class="quest-title">해운대 오뜨호텔</h1>
+                        <h1 class="quest-title">농암대펜션</h1>
                     </div>
                     <div>
-                        <a href="https://hautehotel.kr" target="_blank" class="quest-url">🔗 hautehotel.kr 방문하기</a>
+                        <a href="http://nongampension.com/" target="_blank" class="quest-url">🔗 nongampension.com 방문하기</a>
                     </div>
                 </div>
 
@@ -162,13 +167,11 @@
                             <span>1920 x 1080 PX</span>
                         </div>
                         <div class="screen-display" id="screenDisplay">
-                            <!-- 실제 이미지 사용 시: <img src="capture_pc.jpg" alt="미리보기"> -->
-                            [ PC SCREENSHOT CAPTURE ]
+                            <img src="images/page01_pc.jpg" alt="PC 메인 캡처">
                         </div>
                         <div class="screen-tabs">
-                            <button class="screen-tab-btn active" onclick="switchPreview('PC SCREENSHOT CAPTURE', this)">PC 메인</button>
-                            <button class="screen-tab-btn" onclick="switchPreview('MOBILE SCREENSHOT CAPTURE', this)">모바일</button>
-                            <button class="screen-tab-btn" onclick="switchPreview('SUB PAGE CAPTURE', this)">서브페이지</button>
+                            <button class="screen-tab-btn active" onclick="switchPreview('pc', this)">PC 메인</button>
+                            <button class="screen-tab-btn" onclick="switchPreview('mobile', this)">모바일</button>
                         </div>
                     </div>
 
@@ -177,24 +180,24 @@
                         <div>
                             <div class="status-title">QUEST STATS</div>
                             
-                            <!-- 세부 기여도 게이지 -->
+                            <!-- 세부 기여도 게이지 : 항목명/퍼센트(숫자 2곳: 표기 %, width)를 수정하세요 -->
                             <div class="gauge-group">
                                 <div class="gauge-label">
                                     <span>퍼블리싱 (Publishing)</span>
-                                    <span>100%</span>
+                                    <span>0%</span>
                                 </div>
                                 <div class="gauge-track">
-                                    <div class="gauge-fill" style="width: 100%;"></div>
+                                    <div class="gauge-fill" style="width: 0%;"></div>
                                 </div>
                             </div>
 
                             <div class="gauge-group">
                                 <div class="gauge-label">
                                     <span>기획 & 디자인</span>
-                                    <span>100%</span>
+                                    <span>0%</span>
                                 </div>
                                 <div class="gauge-track">
-                                    <div class="gauge-fill" style="width: 100%;"></div>
+                                    <div class="gauge-fill" style="width: 0%;"></div>
                                 </div>
                             </div>
 
@@ -202,17 +205,17 @@
                             <div style="margin-top: 15px;">
                                 <div class="gauge-label"><span>사용 기술 스택</span></div>
                                 <div class="tech-list">
-                                    <span class="tech-badge">HTML5</span>
-                                    <span class="tech-badge">CSS3</span>
+                                    <span class="tech-badge">Photoshop</span>
+                                    <span class="tech-badge">Illustrator</span>
+                                    <span class="tech-badge">HTML</span>
+                                    <span class="tech-badge">CSS</span>
                                     <span class="tech-badge">JavaScript</span>
-                                    <span class="tech-badge">jQuery</span>
-                                    <span class="tech-badge">반응형 웹</span>
                                 </div>
                             </div>
                         </div>
 
                         <!-- 사이트 방문 버튼 -->
-                        <a href="https://hautehotel.kr" target="_blank" class="pixel-btn primary" style="width: 100%; margin-top: 20px;">
+                        <a href="http://nongampension.com/" target="_blank" class="pixel-btn primary" style="width: 100%; margin-top: 20px;">
                             사이트 바로가기 ↗
                         </a>
                     </div>
@@ -223,7 +226,7 @@
                 <div class="info-section">
                     <div class="info-subhead">📋 PROJECT OVERVIEW</div>
                     <p class="info-desc">
-                        해운대에 위치한 오뜨호텔의 공식 웹사이트로, 방문객이 객실 타입 및 위치 정보를 직관적으로 파악할 수 있도록 제작된 반응형 웹 사이트입니다. 브랜드 인지도 제고와 빠른 예약 전환을 목표로 비주얼 중심의 깔끔한 인터페이스를 구현했습니다.
+                        이 프로젝트에서 내가 맡은 역할과 작업 내용을 입력하세요.
                     </p>
                 </div>
 
@@ -231,24 +234,24 @@
                     <div class="info-subhead">⚡ KEY FEATURES</div>
                     <div class="feature-cards">
                         <div class="feature-item">
-                            <div class="feature-item-title">01. 반응형 UI 구축</div>
-                            <div class="feature-item-desc">데스크톱, 태블릿, 모바일 모든 기기 해상도에서 최적화된 레이아웃을 제공합니다.</div>
+                            <div class="feature-item-title">01. 작업 내용 제목</div>
+                            <div class="feature-item-desc">내가 직접 작업한 내용을 설명하세요.</div>
                         </div>
                         <div class="feature-item">
-                            <div class="feature-item-title">02. 객실 모달 갤러리</div>
-                            <div class="feature-item-desc">별도 페이지 이동 없이 모달창에서 객실별 사진과 상세 옵션을 확인하도록 구성했습니다.</div>
+                            <div class="feature-item-title">02. 작업 내용 제목</div>
+                            <div class="feature-item-desc">내가 직접 작업한 내용을 설명하세요.</div>
                         </div>
                         <div class="feature-item">
-                            <div class="feature-item-title">03. 외부 예약 연동</div>
-                            <div class="feature-item-desc">실시간 예약 및 외부 숙박 플랫폼 링크와의 직관적인 아웃바운드 구조를 구축했습니다.</div>
+                            <div class="feature-item-title">03. 작업 내용 제목</div>
+                            <div class="feature-item-desc">내가 직접 작업한 내용을 설명하세요.</div>
                         </div>
-                    </div>
+                        </div>
                 </div>
 
                 <!-- 하단 목록 돌아가기 및 다음 프로젝트 버튼 -->
                 <div class="nav-bottom">
                     <a href="../sub/portfolio01.html" class="pixel-btn">◀ 목록으로 돌아가기</a>
-                    <a href="#" class="pixel-btn primary">다음 프로젝트 ▶</a>
+                    <a href="page02.html" class="pixel-btn primary">다음 프로젝트 ▶</a>
                 </div>
 
             </div>
@@ -268,11 +271,15 @@
         });
 
         // 캡처 화면 미리보기 탭 전환
-        function switchPreview(text, btn) {
+        function switchPreview(type, btn) {
             document.querySelectorAll('.screen-tab-btn').forEach(b => b.classList.remove('active'));
             btn.classList.add('active');
-            
-            document.getElementById('screenDisplay').innerText = `[ ${text} ]`;
+
+            const box = document.getElementById('screenDisplay');
+            const files = { pc: 'images/page01_pc.jpg', mobile: 'images/page01_mo.jpg' };
+            const img = '<img src="' + files[type] + '" alt="' + type + ' 캡처">';
+            // 모바일은 휴대폰 프레임 안에 표시
+            box.innerHTML = type === 'mobile' ? '<div class="phone-frame">' + img + '</div>' : img;
         }
     </script>
 </body>
